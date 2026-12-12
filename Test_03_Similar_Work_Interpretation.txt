@@ -1,0 +1,80 @@
+🇮🇳 BharatTender AI
+Government Tender Intelligence & MSME Decision Support | Group C-10
+
+Decision-support prototype only. Verify every requirement against the latest official tender document and corrigenda. This system does not provide legal eligibility certification.
+
+Upload tender PDFs and Excel BOQ files
+
+MTF.pdf
+Drag and drop files here
+Limit 200MB per file • PDF, XLS, XLSX
+MTF.pdf
+2.2MB
+Extracted 305 text chunks from 1 document(s).
+
+
+Tender Q&A
+
+
+Structured extraction
+
+
+MSME assessment
+
+
+Document preview
+
+Tender Intelligence and Q&A
+Ask questions about the uploaded government tender. The system retrieves relevant document passages.
+
+Ask a question about the uploaded tender
+
+Explain all three alternative similar-work eligibility routes in this tender.  State: 1. Number of completed works required. 2. Minimum value required for each route. 3. Definition of similar work. 4. Applicable experience period. 5. Source page numbers.  Calculate the thresholds using the estimated contract cost of ₹9,96,084.  Treat the three routes as alternatives, not cumulative requirements.  Do not invent missing conditions.
+
+Retrieved evidence
+MTF.pdf | Page 3 | Score 0.217
+
+FOOD CORPORATION OF INDIA: KERALA REGION REGIONAL OFFICE, KESAVADASAPURAM, THIRUVANANTHAPURAM ENGG/EM/PTN/11/2026-27 Date: Approved Date TENDER NOTICE (For EM Works) Online Percentage rate tenders under two bid system are invited on behalf of the Food Corporation of India for the following works from the appropriate class* of approved contractors of CPWD, State PWDs, MES, Railways, and Public Sector undertakings / Enterprises of the Central Government and State Government who have satisfactorily completed during the last seven years, ending last day of the month previous to the one in which the Tenders are invited at least three similar works **of costing not less than the amount equal to 40% of the estimated cost put to Tender or two similar works costing not less than the amount equal to 60% of the estimated cost put to Tender or One similar work of aggregate cost not less than the amount equal to 80% of the estimated cost put to Tender, in any of the organization listed above for registration in NIT. *Appropriate class means registration limit must be equal to or more than estimated cost put to tender. ** Similar work means works related to General Electrical Repairs and Maintenance works in Godowns / Buildings as per scope of work. *Estimated Last date Time and Time of cost put to Earnest and time for Date of Sl. Completion NIT No. Name of Work and Location Tender Money sub
+
+MTF.pdf | Page 18 | Score 0.099
+
+MTF.pdf | Page 85 | Score 0.099
+
+MTF.pdf | Page 18 | Score 0.093
+
+MTF.pdf | Page 110 | Score 0.084
+
+Grounded AI answer
+Based strictly on the supplied evidence, the details of the three alternative similar-work eligibility routes are set out below.
+
+1 & 2. Number of Completed Works and Minimum Value Required
+The tender sets out three alternative routes based on the estimated cost put to tender of ₹9,96,084 [MTF.pdf, page 18, page 85]:
+
+Route 1:
+Number of works: At least three (3) similar works [MTF.pdf, page 3].
+Explicit minimum percentage: Costing not less than 40% of the estimated cost put to tender for each work [MTF.pdf, page 3].
+Calculated threshold: 40% of ₹9,96,084 = ₹3,98,433.60 each.
+Route 2:
+Number of works: At least two (2) similar works [MTF.pdf, page 3].
+Explicit minimum percentage: Costing not less than 60% of the estimated cost put to tender for each work [MTF.pdf, page 3].
+Calculated threshold: 60% of ₹9,96,084 = ₹5,97,650.40 each.
+Route 3:
+Number of works: One (1) similar work [MTF.pdf, page 3].
+Explicit minimum percentage: Aggregate cost not less than 80% of the estimated cost put to tender [MTF.pdf, page 3].
+Calculated threshold: 80% of ₹9,96,084 = ₹7,96,867.20.
+3. Definition of Similar Work
+Definition: "Similar work means works related to General Electrical Repairs and Maintenance works in Godowns / Buildings as per scope of work" [MTF.pdf, page 3].
+4. Applicable Experience Period
+Works must have been satisfactorily completed "during the last seven years, ending last day of the month previous to the one in which the Tenders are invited" [MTF.pdf, page 3].
+5. Source Page Numbers
+Eligibility routes, percentages, experience period, and definition of similar work: MTF.pdf, page 3
+Estimated cost put to tender (₹9,96,084): MTF.pdf, page 18, page 85
+Explicit Facts vs. Interpretation / Calculation
+Explicit Facts: The percentages (40%, 60%, 80%), the experience window (last 7 years ending the last day of the month previous to tender invitation), the definition of similar work, and the estimated cost of ₹9,96,084 are explicitly stated in the text [MTF.pdf, page 3, page 18, page 85].
+Calculation / Interpretation: The exact rupee figures (₹3,98,433.60, ₹5,97,650.40, and ₹7,96,867.20) are mathematical calculations derived by applying the stated percentages to the stated estimated cost.
+What a Human Must Verify
+Tender Invitation Date: The exact date the tender was invited must be confirmed to determine the actual cutoff date for the 7-year experience period (the exact "Approved Date" is not filled in on page 3) [MTF.pdf, page 3].
+Rounding Rules: Whether the procuring entity applies exact decimals or rounds financial thresholds to the nearest integer.
+Issuing Organization: That past work experience certificates were issued by an approved organization specified in the tender (CPWD, State PWDs, MES, Railways, or Central/State Government PSUs/Enterprises) [MTF.pdf, page 3].
+Scope Alignment: Whether the scope of past work claimed in the completion certificates aligns fully with "General Electrical Repairs and Maintenance works in Godowns / Buildings" as defined [MTF.pdf, page 3].
+Contractor Registration Class: That the contractor's registration limit in the appropriate class meets or exceeds the estimated cost put to tender [MTF.pdf, page 3].

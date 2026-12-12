@@ -1,0 +1,39 @@
+Tender Intelligence and Q&A
+Ask questions about the uploaded government tender. The system retrieves relevant document passages.
+
+Ask a question about the uploaded tender
+
+According to the uploaded FCI tender, state:  1. Estimated contract cost 2. EMD 3. Performance guarantee percentage 4. Security deposit percentage 5. Contract duration  For every answer, provide the exact source page number and supporting evidence.  Do not infer missing values. If information is unavailable, explicitly say so.
+
+Retrieved evidence
+MTF.pdf | Page 9 | Score 0.188
+
+NOTE: - If the Tenderer whose Tender considered for acceptance fails to furnish the prescribed Performance Guarantee with in prescribed period the tenderer will be suspended for one year and the tenderer shall not be eligible to bid for any tender in the organisation for one year from the date of issue of suspension order. 10(a) The contractor whose Tender is accepted will be required to furnish by way of Security Deposit for the due fulfilment of his contract sum as under :- @ 5% of the Tendered value of contract put to Tender without limit. The Security Deposit will be collected by deduction @ 5% (Five Percentage) from the running bills of the contractor. The Security Deposit will be in addition to the Performance Guarantee. The Security Deposit shall not earn any interest. If the successful tenderer had previously held any contract and furnished security deposit, the same shall not be adjusted against this tender and a fresh security deposit will be required to be furnished. 11. The acceptance of a Tender will rest with the competent authority AGM (E/M), RO, Thiruvananthapuram who does not bind himself to accept the Lowest Tender and reserves to himself the authority to reject any or all of the Tenders received without assigning any reasons. All Tenders in which any of the prescribed conditions are not fulfilled, or are incomplete in any respect are liable to be rejected. 11
+
+MTF.pdf | Page 22 | Score 0.180
+
+MTF.pdf | Page 8 | Score 0.154
+
+MTF.pdf | Page 21 | Score 0.153
+
+MTF.pdf | Page 16 | Score 0.148
+
+Grounded AI answer
+Based on the supplied evidence, here are the answers:
+
+1. Estimated Contract Cost
+Status: Not found in the supplied evidence.
+Explicit Fact: The text states that Earnest Money is "@ 2% Value of contract amounting Rs. 20,000/-" [MTF.pdf, page 8], but the explicit total estimated contract cost itself is nowhere stated.
+Note on interpretation: While one might mathematically infer a value of Rs. 10,00,000 from the 2% EMD calculation, doing so would be an unverified inference, which is prohibited.
+2. Earnest Money Deposit (EMD)
+Explicit Fact: "@ 2% Value of contract amounting Rs. 20,000/- (Rupees Twenty Thousand Only)" [MTF.pdf, page 8].
+3. Performance Guarantee Percentage
+Explicit Fact: 5% (Five percent) of the estimated cost put to tender (ECPT) or contract amount of the work put to tender, whichever is higher [MTF.pdf, page 8, page 21].
+4. Security Deposit Percentage
+Explicit Fact: 5% of the tendered value of the contract / work (collected via deduction @ 5% from running bills) [MTF.pdf, page 9, page 22].
+5. Contract Duration
+Status: Not found in the supplied evidence.
+What a Human Must Verify
+Estimated Cost of Work: Check the Bid Notice / Schedule 'F' / NIT in the complete tender document for the explicit estimated cost.
+Contract Duration / Completion Period: Check the Time Allowed / Contract Period specified in Schedule 'F' or the Notice Inviting Tender (NIT).
+Payment Modes & Details: Verify RTGS/NEFT details and bank guarantee submission timelines mentioned under Schedule 'F'.

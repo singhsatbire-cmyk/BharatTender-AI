@@ -1,0 +1,6 @@
+question_id,record_id,question,expected_answer,expected_source_page,relevant_passage_id,answerable,review_notes
+Q001,T001,What is the minimum annual turnover?,,,"",Unknown,Populate from manually verified tender clause
+Q002,T001,What is the EMD amount?,,,"",Unknown,Populate from manually verified tender clause
+Q003,T001,What is the bid submission deadline?,,,"",Unknown,Check latest corrigendum before recording answer
+Q004,T001,Which documents must accompany the technical bid?,,,"",Unknown,Populate from original tender document
+Q005,T001,What is the minimum relevant work experience?,,,"",Unknown,Populate from manually verified tender clause

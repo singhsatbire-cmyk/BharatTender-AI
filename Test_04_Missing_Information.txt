@@ -1,0 +1,56 @@
+🇮🇳 BharatTender AI
+Government Tender Intelligence & MSME Decision Support | Group C-10
+
+Decision-support prototype only. Verify every requirement against the latest official tender document and corrigenda. This system does not provide legal eligibility certification.
+
+Upload tender PDFs and Excel BOQ files
+
+MTF.pdf
+Drag and drop files here
+Limit 200MB per file • PDF, XLS, XLSX
+MTF.pdf
+2.2MB
+Extracted 305 text chunks from 1 document(s).
+
+
+Tender Q&A
+
+
+Structured extraction
+
+
+MSME assessment
+
+
+Document preview
+
+Tender Intelligence and Q&A
+Ask questions about the uploaded government tender. The system retrieves relevant document passages.
+
+Ask a question about the uploaded tender
+
+What is the minimum annual turnover requirement for bidders?  Give the exact amount and source page.  If the tender does not specify a minimum annual turnover requirement in the available evidence, explicitly state that it cannot be confirmed.  Do not estimate, infer or invent a figure.
+
+Retrieved evidence
+MTF.pdf | Page 40 | Score 0.085
+
+er previous to the quarter pertaining to stipulated date of Completion or the minimum wage prevailing on the last date of the quarter previous to the one under consideration, whichever is less, shall be considered.) Llo : Minimum daily wage in rupees of an unskilled adult male mazdoor, fixed under any law, statutory rule or order as on the last stipulated date of receipt of Tender including extension, if any. (vii) The following principles will be followed while working out the compensation as per sub- para (vi) above. (a) The minimum wage of an unskilled male mazdoor mentioned in sub-para (vi) above shall be the higher of the wage notified by Government of India, Ministry of Labour and that notified by the local administration both relevant to the place of work and the period of reckoning. (b) The escalation for labour also shall be paid at the same quarterly intervals when escalation due to increase in cost of materials and/or P.O.L. is paid under this clause. If such revision of minimum wages takes place during any such quarterly intervals, the escalation compensation shall be payable at revised rates only for work done in subsequent quarters; (c) Irrespective of variations in minimum wages of any category of labour, for the purpose of this clause, the variation in the rate for an unskilled adult male mazdoor alone shall form the basis for working out the escalation compensa
+
+MTF.pdf | Page 49 | Score 0.085
+
+MTF.pdf | Page 88 | Score 0.083
+
+MTF.pdf | Page 31 | Score 0.082
+
+MTF.pdf | Page 97 | Score 0.080
+
+Grounded AI answer
+Not found in the supplied evidence
+
+The minimum annual turnover requirement for bidders cannot be confirmed from the available text. The provided excerpts do not mention or specify any turnover criteria or financial thresholds for bidder eligibility.
+
+Distinction of Explicit Facts from Interpretation
+Explicit Fact: The provided pages contain provisions concerning labour escalation and minimum wages [MTF.pdf, page 40], payment of wages and maintenance of labour registers [MTF.pdf, page 49], material indents [MTF.pdf, page 31], technical representative requirements and material variations [MTF.pdf, page 88], and state registration reporting [MTF.pdf, page 97].
+Interpretation/Absence: None of these clauses establish bidder financial turnover criteria.
+What a Human Must Verify
+A human must verify the complete tender document—specifically sections such as the Notice Inviting Tender (NIT), Eligibility Criteria, Prequalification Criteria, or Instructions to Bidders (ITB)—to locate the explicit minimum annual or average annual financial turnover requirement and the relevant financial years to be considered.

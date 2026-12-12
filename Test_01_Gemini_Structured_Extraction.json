@@ -1,0 +1,74 @@
+{
+  "tender_title":{
+    "value":"Annual Maintenance Contract for Electrical Installations including pumpsets along with the requisite materials at FSD Angamaly and FSD Kochi under FCI DO Kochi for the year 2026-27 (Period: 12 Months)",
+    "evidence_quote":"Annual Maintenance Contract for Electrical Installations including pumpsets along with the requisite materials at FSD Angamaly and FSD Kochi under FCI DO Kochi for the year 2026-27 (Period: 12 Months)",
+    "page":1
+  },
+  "tender_reference":{
+    "value":"ENGG\/EM\/PTN\/11\/2026-27",
+    "evidence_quote":"ENGG\/EM\/PTN\/11\/2026-27 Date: Approved Date",
+    "page":3
+  },
+  "procuring_entity":{
+    "value":"Food Corporation of India",
+    "evidence_quote":"FOOD CORPORATION OF INDIA: KERALA REGION REGIONAL OFFICE, KESAVADASAPURAM, THIRUVANANTHAPURAM",
+    "page":3
+  },
+  "location":{
+    "value":"Food Corporation of India, FSD Kochi Site A & C and FSD Angamaly under Divisional Office Kochi, Kerala",
+    "evidence_quote":"At Food Corporation of India, FSD Kochi Site A & C and FSD Angamaly under Divisional Office Kochi, Kerala",
+    "page":7
+  },
+  "estimated_value_inr":{
+    "value":996084,
+    "evidence_quote":"Estimated cost of Rs. 9,96,084\/- (Rupees Nine Lakh Ninety Six Thousand Eighty Four Only)",
+    "page":7
+  },
+  "emd_inr":{
+    "value":20000,
+    "evidence_quote":"Each tender must be accompanied by an Earnest Money @ 2% Value of contract amounting Rs. 20,000\/- (Rupees Twenty Thousand Only)",
+    "page":8
+  },
+  "tender_fee_inr":{
+    "value":1180,
+    "evidence_quote":"Cost of Bid Document Rs. 1180\/- through NEFT\/RTGS",
+    "page":7
+  },
+  "submission_deadline":{
+    "value":"18.12.2026 at 03:00 PM",
+    "evidence_quote":"18.12.2026 at 03:00 PM",
+    "page":3
+  },
+  "work_period":{
+    "value":"365 Days",
+    "evidence_quote":"365 Days",
+    "page":3
+  },
+  "minimum_turnover":null,
+  "minimum_experience":{
+    "value":"Satisfactorily completed during the last seven years, ending last day of the month previous to the one in which the Tenders are invited at least three similar works costing not less than 40% of the estimated cost, or two similar works costing not less than 60% of the estimated cost, or one similar work of aggregate cost not less than 80% of the estimated cost",
+    "evidence_quote":"satisfactorily completed during the last seven years, ending last day of the month previous to the one in which the Tenders are invited at least three similar works **of costing not less than the amount equal to 40% of the estimated cost put to Tender or two similar works costing not less than the amount equal to 60% of the estimated cost put to Tender or One similar work of aggregate cost not less than the amount equal to 80% of the estimated cost put to Tender",
+    "page":3
+  },
+  "technical_eligibility":{
+    "value":"Appropriate class of approved contractors of CPWD, State PWDs, MES, Railways, and Public Sector undertakings \/ Enterprises of the Central Government and State Government, where registration limit must be equal to or more than estimated cost put to tender. Similar work means works related to General Electrical Repairs and Maintenance works in Godowns \/ Buildings as per scope of work. Must hold a valid electrical license certificate.",
+    "evidence_quote":"from the appropriate class* of approved contractors of CPWD, State PWDs, MES, Railways, and Public Sector undertakings \/ Enterprises of the Central Government and State Government who have satisfactorily completed during the last seven years... *Appropriate class means registration limit must be equal to or more than estimated cost put to tender. ** Similar work means works related to General Electrical Repairs and Maintenance works in Godowns \/ Buildings as per scope of work.",
+    "page":3
+  },
+  "required_documents":{
+    "value":[
+      "Copies of original payment instrument of NEFT \/RTGS towards the cost of Tender Document and Earnest Money Deposit",
+      "Copy of valid registration certificate of appropriate value issued by any organization as specified in Tender Notice",
+      "Copies of Registration certificate under Indian Partnership Act in case of Partnership firm \/ company in corporation certificate in case of Ltd. Company \/ Affidavit in case of proprietary firm along with power of attorney and other documents",
+      "Copies of experience\/work completion certificates of required amount as per the conditions of Tender Notice",
+      "Tender Acceptance Letter (Annexure-B) in the firm \/ company letter head duly filled & signed by the Authority with a seal of Firm \/ company",
+      "Copy of PAN Card",
+      "Copy of Goods and Service tax registration certificate",
+      "Copy of financial turnover certificate for previous three years issued by Chartered Accountant",
+      "Copy of valid electrical license certificate issued by any Organization as specified in the Tender Notice"
+    ],
+    "evidence_quote":"The following documents are to be scanned and uploaded within the period of bid submission furnished by the Contractor along with Technical Bid as per the tender document: i) Copies of original payment instrument of NEFT \/RTGS as specified in this tender document towards the cost of Tender Document and Earnest Money Deposit. ii) Copy of valid registration certificate of appropriate value issued by any organization as specified in Tender Notice. iii) Copies of Registration certificate under Indian Partnership Act in case of Partnership firm \/ company in corporation certificate in case of Ltd. Company \/ Affidavit in case of proprietary firm along with power of attorney and other documents as per the conditions stipulated in Para 2(b),(c),(d) at Page No. 13 under the General Rules & Directions for the guidance of contractors in the tender document. iv) Copies of experience\/work completion certificates of required amount as per the conditions of Tender Notice. v) Tender Acceptance Letter (Annexure-B) in the firm \/ company letter head duly filled & signed by the Authority with a seal of Firm \/ company. vi) Copy of PAN Card. vii) Copy of Goods and Service tax registration certificate. viii) Copy of financial turnover certificate for previous three years issued by Chartered Accountant. ix) Copy of valid electrical license certificate issued by any Organization as specified in the Tender Notice.",
+    "page":5
+  },
+  "corrigendum_notes":null
+}
